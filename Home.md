@@ -29,6 +29,8 @@ conda create -n diamond python=2.7 bioconda::diamond -y
 
 Do not switch to this environment. FUGUE will use it on its own at a later stage.
 
+In case you already have an environment called `diamond`, name this new environment anything you want, and then modify the file `FUGUE/src/utils/diamond/0_just_run_this.sh` and change the name `diamond` on lines 4, 5, and 6.
+
 # Authentication
 FUGUE downloads fungi data from the following databases:
 
