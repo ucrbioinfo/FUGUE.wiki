@@ -56,12 +56,12 @@ We recommend opening a [tmux](https://chat.openai.com/share/e22d5e25-04c9-414d-9
 
 1. Modify `src/utils/diamond/config.yaml` to point to the correct FULL PATH of the CDS and proteome files for your reference species, as you see in the provided example configuration file that I used for myself.
 
-```
-cds_path: '/point/to/your/own/path/FUGUE/my_data/saccharomyces_cerevisiae_cds.fna'
-proteome_path: '/point/to/your/own/path/FUGUE/my_data/proteomes/saccharomyces_cerevisiae.faa'
-
-query_proteins_dir: '/point/to/your/own/path/FUGUE/data/fourdbs_concat/proteomes/' # Do not change the path after /FUGUE/data/...
-```
+    ```
+    cds_path: '/point/to/your/own/path/FUGUE/my_data/saccharomyces_cerevisiae_cds.fna'
+    proteome_path: '/point/to/your/own/path/FUGUE/my_data/proteomes/saccharomyces_cerevisiae.faa'
+    
+    query_proteins_dir: '/point/to/your/own/path/FUGUE/data/fourdbs_concat/proteomes/' # Do not change the path after /FUGUE/data/...
+    ```
 
 1. Navigate to the root directory and run FUGUE again `python src/main.py`. Select option 10 to run DIAMOND. This will generate `Orthogroups.tsv` and removes orthogroups with < 30% protein identity. It will also generate a species list called `fourdbs_hi_input_species.csv` under `data/fourdbs_concat/`.
 
